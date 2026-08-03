@@ -1,0 +1,15 @@
+{
+  "name": "TradeTalk 外贸英语开口说",
+  "short_name": "TradeTalk",
+  "description": "面向外贸新手的英语口语练习应用",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#092239",
+  "theme_color": "#092239",
+  "icons": [
+    { "src": "./app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
